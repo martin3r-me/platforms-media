@@ -1,5 +1,8 @@
 {{-- resources/views/vendor/media/livewire/sidebar-content.blade.php --}}
 <div>
+    {{-- Service Header --}}
+    <x-sidebar-module-header module-name="Media Service" />
+    
     {{-- Abschnitt: Allgemein --}}
     <div>
         <h4 x-show="!collapsed" class="p-3 text-sm italic text-secondary uppercase">Allgemein</h4>

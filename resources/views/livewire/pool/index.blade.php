@@ -1,4 +1,4 @@
-<div class="p-3">
+<div class="p-3" x-data="{ activeTab: '{{ $activeTab ?? 'all' }}' }">
     <h1 class="text-2xl font-bold mb-4">Media Pool</h1>
 
     <div class="d-flex justify-between mb-4">
